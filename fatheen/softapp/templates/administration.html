@@ -1,0 +1,38 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ember &amp; Hearth | Administration</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <div class="container">
+        <header class="brand-header">
+            <img src="{% static 'logo.png' %}" alt="Ember and Hearth Logo" class="brand-logo">
+            <div class="brand-name">EMBER &amp; HEARTH</div>
+        </header>
+        <nav class="navbar">
+            <a href="{% url 'home' %}">Home</a>
+            <a href="{% url 'menu' %}">Menu</a>
+            <a href="{% url 'administration' %}" class="active">Administration</a>
+            <a href="{% url 'contact' %}">Contact Us</a>
+        </nav>
+        <div class="page-heading"><h1>Administration</h1><p>Leadership &amp; Kitchen Management Team</p></div>
+        <section class="staff-grid">
+            {% for name, role, image in staff %}
+            <div class="staff-card">
+                <img src="{% static image %}" alt="{{ name }}">
+                <h3>{{ name }}</h3>
+                <div class="staff-role">{{ role }}</div>
+            </div>
+            {% endfor %}
+        </section>
+        <footer class="site-footer">
+            <div class="footer-left"><img src="{% static 'logo.png' %}" alt="Ember and Hearth" class="footer-logo"></div>
+            <div class="footer-credit">Designed and Developed by Mohamed Fatheen</div>
+        </footer>
+    </div>
+</body>
+</html>

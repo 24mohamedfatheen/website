@@ -1,0 +1,59 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ember &amp; Hearth | Home</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <div class="container">
+        <header class="brand-header">
+            <img src="{% static 'logo.png' %}" alt="Ember and Hearth Logo" class="brand-logo">
+            <div class="brand-name">EMBER &amp; HEARTH</div>
+        </header>
+        <nav class="navbar">
+            <a href="{% url 'home' %}" class="active">Home</a>
+            <a href="{% url 'menu' %}">Menu</a>
+            <a href="{% url 'administration' %}">Administration</a>
+            <a href="{% url 'contact' %}">Contact Us</a>
+        </nav>
+        <section class="hero-banner">
+            <img src="{% static 'banner.jpg' %}" alt="Weekend Special Banner" class="hero-bg">
+            <div class="hero-content">
+                <h1>30% Off This Weekend</h1>
+                <p>Enjoy wood-fired mains, house-crafted bowls, and seasonal specials all weekend long. Freshly prepared daily with bold flavors and warm hospitality for dine-in and takeaway.</p>
+            </div>
+        </section>
+        <section class="three-col">
+            <article class="info-card">
+                <h2>Our New Menu</h2>
+                <img src="{% static 'menu-card.jpg' %}" alt="Our New Menu">
+                <p>Explore our freshly updated seasonal lineup featuring smoky grills, hearty plates, crisp salads, and signature desserts crafted for every craving.</p>
+                <a href="{% url 'menu' %}" class="card-link">See our new menu</a>
+            </article>
+            <article class="info-card">
+                <h2>Book a table</h2>
+                <img src="{% static 'table-card.jpg' %}" alt="Book a table">
+                <p>Planning a family dinner, group hangout, or quick lunch break? Reserve your spot ahead and skip the wait during peak dining hours.</p>
+                <a href="{% url 'contact' %}" class="card-link">Book your table now</a>
+            </article>
+            <article class="info-card">
+                <h2>Opening Hours</h2>
+                <img src="{% static 'hours-card.jpg' %}" alt="Opening Hours">
+                <p>Visit us for lunch and dinner service throughout the week.</p>
+                <ul class="hours-list">
+                    <li>Mon - Fri: 11am - 10pm</li>
+                    <li>Sat: 11am - 11pm</li>
+                    <li>Sun: 12pm - 9:30pm</li>
+                </ul>
+            </article>
+        </section>
+        <footer class="site-footer">
+            <div class="footer-left"><img src="{% static 'logo.png' %}" alt="Ember and Hearth" class="footer-logo"></div>
+            <div class="footer-credit">Designed and Developed by Mohamed Fatheen</div>
+        </footer>
+    </div>
+</body>
+</html>
